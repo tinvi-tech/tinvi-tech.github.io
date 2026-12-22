@@ -124,8 +124,9 @@ footer .tag{display:block;margin-bottom:.8rem}
         <p>Application mobile Android de santé familiale : profils, vaccination, documents, accès d'urgence par QR, utilisable hors ligne. Pas encore publiée.</p>
       </li>
       <li>
-        <div class="p-head"><span class="p-name">FleetCheck</span><span class="status dev">En développement</span></div>
-        <p>Suivi de l'entretien et de l'état des véhicules prioritaires, utilisable hors ligne. Pas encore publiée.</p>
+        <div class="p-head"><span class="p-name">FleetCheck</span><span class="status live">Version de test</span></div>
+        <p>Application web installable pour suivre l'entretien et l'état des véhicules prioritaires, utilisable hors ligne.</p>
+        <a id="link-fleetcheck" href="#">Découvrir et installer FleetCheck</a>
       </li>
     </ul>
   </section>
@@ -169,6 +170,7 @@ footer .tag{display:block;margin-bottom:.8rem}
 var CONFIG = {
   STUDIO_URL: "https://tinvi-tech.github.io/",           /* URL du site : changer ici le jour du domaine */
   HISTOREVISE_URL: "https://tinviananiaamoussou.github.io/HistoRevise/index.html",
+  FLEETCHECK_URL: "https://tinvi-tech.github.io/fleetcheck-app/presentation.html",
   JOIN_FORM_URL: "https://form.jotform.com/263521390333047", /* formulaire de candidature (Jotform) */
   CONTACT_EMAIL: "tinvitech@gmail.com",          /* ex. "contact@exemple.com" */
   CONTACT_WHATSAPP: "2290155764646"                        /* format international sans + ni espaces : 229 + numéro à 10 chiffres */
@@ -180,6 +182,8 @@ var CONFIG = {
 
   $("link-historevise").href=CONFIG.HISTOREVISE_URL;
   $("link-historevise").rel="noopener";
+
+  $("link-fleetcheck").href=CONFIG.FLEETCHECK_URL;
 
   if(CONFIG.JOIN_FORM_URL){var j=$("link-join");j.href=CONFIG.JOIN_FORM_URL;j.rel="noopener";j.hidden=false;}
   else $("join-soon").hidden=false;
