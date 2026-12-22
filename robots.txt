@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://tinviananiaamoussou.github.io/sitemap.xml
+Sitemap: https://tinvi-tech.github.io/sitemap.xml
