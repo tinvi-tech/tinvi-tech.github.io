@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://tinvi-tech.github.io/sitemap.xml
